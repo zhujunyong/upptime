@@ -12,7 +12,7 @@
     "uptimeYear": "99.96%",
     "time": 765,
     "timeDay": 549,
-    "timeWeek": 696,
+    "timeWeek": 705,
     "timeMonth": 743,
     "timeYear": 744,
     "dailyMinutesDown": {
@@ -27,14 +27,14 @@
     "icon": "https://www.ibm.com/favicon.ico",
     "slug": "fans-of-z-hl-group-page",
     "status": "up",
-    "uptime": "56.18%",
+    "uptime": "56.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.85%",
-    "uptimeYear": "32.77%",
+    "uptimeYear": "32.98%",
     "time": 649,
     "timeDay": 394,
-    "timeWeek": 452,
+    "timeWeek": 466,
     "timeMonth": 463,
     "timeYear": 650,
     "dailyMinutesDown": {
@@ -292,18 +292,20 @@
     "url": "https://community.ibm.com/zsystems/neighborhood/home/",
     "icon": "https://www.ibm.com/favicon.ico",
     "slug": "neighborhood-home-page",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 308,
-    "timeDay": 372,
-    "timeWeek": 317,
-    "timeMonth": 298,
-    "timeYear": 308,
-    "dailyMinutesDown": {}
+    "time": 307,
+    "timeDay": 243,
+    "timeWeek": 296,
+    "timeMonth": 292,
+    "timeYear": 307,
+    "dailyMinutesDown": {
+      "2026-12-18": 1
+    }
   },
   {
     "name": "IBM Z Advocacy Hub",
@@ -318,7 +320,7 @@
     "uptimeYear": "99.97%",
     "time": 307,
     "timeDay": 311,
-    "timeWeek": 287,
+    "timeWeek": 292,
     "timeMonth": 293,
     "timeYear": 297,
     "dailyMinutesDown": {
@@ -358,7 +360,7 @@
     "uptimeYear": "100.00%",
     "time": 530,
     "timeDay": 614,
-    "timeWeek": 365,
+    "timeWeek": 376,
     "timeMonth": 489,
     "timeYear": 530,
     "dailyMinutesDown": {}
@@ -368,19 +370,20 @@
     "url": "https://community.ibm.com/zsystems/api/beamz-core/contents/findAll",
     "icon": "https://www.ibm.com/favicon.ico",
     "slug": "api-beamz-core-contents-find-all",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 302,
-    "timeDay": 277,
-    "timeWeek": 303,
-    "timeMonth": 298,
-    "timeYear": 302,
+    "time": 301,
+    "timeDay": 242,
+    "timeWeek": 294,
+    "timeMonth": 295,
+    "timeYear": 301,
     "dailyMinutesDown": {
-      "2026-08-20": 32
+      "2026-08-20": 32,
+      "2026-12-18": 1
     }
   },
   {
@@ -388,19 +391,20 @@
     "url": "https://community.ibm.com/zsystems/api/beamz-agenda/events/findAll",
     "icon": "https://icons.duckduckgo.com/ip3/community.ibm.com.ico",
     "slug": "api-beamz-agenda-events-find-all",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 809,
-    "timeDay": 858,
-    "timeWeek": 939,
-    "timeMonth": 915,
-    "timeYear": 809,
+    "time": 803,
+    "timeDay": 496,
+    "timeWeek": 845,
+    "timeMonth": 890,
+    "timeYear": 803,
     "dailyMinutesDown": {
-      "2026-08-20": 32
+      "2026-08-20": 32,
+      "2026-12-18": 1
     }
   },
   {
@@ -408,19 +412,20 @@
     "url": "https://community.ibm.com/zsystems/api/beamz-advocacy/job-types/findAll",
     "icon": "https://icons.duckduckgo.com/ip3/community.ibm.com.ico",
     "slug": "api-beamz-advocacy-job-types-find-all",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 293,
-    "timeDay": 280,
-    "timeWeek": 317,
-    "timeMonth": 303,
-    "timeYear": 293,
+    "time": 292,
+    "timeDay": 258,
+    "timeWeek": 315,
+    "timeMonth": 301,
+    "timeYear": 292,
     "dailyMinutesDown": {
-      "2026-08-20": 32
+      "2026-08-20": 32,
+      "2026-12-18": 1
     }
   },
   {
@@ -428,19 +433,20 @@
     "url": "https://community.ibm.com/zsystems/api/zisvcat-core/categories/findAll",
     "icon": "https://www.ibm.com/favicon.ico",
     "slug": "api-zisvcat-core-categories-find-all",
-    "status": "up",
+    "status": "down",
     "uptime": "99.98%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 279,
-    "timeDay": 117,
-    "timeWeek": 176,
-    "timeMonth": 261,
-    "timeYear": 279,
+    "time": 278,
+    "timeDay": 144,
+    "timeWeek": 180,
+    "timeMonth": 258,
+    "timeYear": 278,
     "dailyMinutesDown": {
-      "2026-08-20": 32
+      "2026-08-20": 32,
+      "2026-12-18": 0
     }
   }
 ]
